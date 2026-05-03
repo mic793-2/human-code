@@ -57,3 +57,49 @@ ALTRIMENTI
 
 
 FINE
+
+
+
+***********************************************************************************
+
+2. Aprire un pacchetto di figurine
+Ce l’ho, mi manca!
+Che emozione, ogni volta che apro un pacchetto nuovo... chissà se troverò quella figurina così rara!
+Dopo averle sfilate dal pacchetto, me le passo tra le mani controllando nell’album: attacco subito quelle nuove, mentre le doppie le metto in un mazzetto a parte. Ormai ne sto accumulando diverse, spero di riuscire a combinare diversi scambi sabato con i miei amici! 
+
+
+SOLUZIONE
+
+INIZIO
+
+Prendo un pacchetto di figurine
+Apro il pacchetto 
+Estraggo tutte le figurine
+Creo un mazzetto vuoto chiamato figurineDoppie
+
+PER OGNI figurina estratta dal pacchetto
+    Controllo il numero della figurina
+    Cerco il numero nell'album
+
+    SE la figurina manca nell'album ALLORA
+        Attacco la figurina nello spazio corretto
+        Segno la figurina come nuova
+    ALTRIMENTI
+        Metto la figurina nel mazzetto delle doppie
+
+
+SE il mazzetto delle doppie non è vuoto ALLORA
+    Conservo le doppie per scambiarle con gli amici
+ALTRIMENTI
+    Ho trovato solo figurine nuove
+
+
+FINE
+
+
+
+***********************************************************************************
+
+
+
+
