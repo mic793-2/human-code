@@ -1,0 +1,59 @@
+1. Fare la spesa seguendo una lista
+Fatti mandare dalla mamma a prendere il latte
+Nel frigo si inizia a sentire l’eco, perciò è ora di fare rifornimenti!
+Visto che dimentico sempre qualcosa, decido di appuntarmi tutto ciò che manca in una lista, così una volta al supermercato, girando tra gli scaffali, posso verificare di aver preso tutto e Ricky non rimane senza crocchette come l’ultima volta, povero! Devo ricordarmi di usare il coupon che scade a fine mese, per il resto dovrebbero bastarmi i contanti che ho in portafogli, sempre se non mi faccio prendere la mano con gli snack extra! 
+
+
+SOLUZIONE
+
+INIZIO
+
+Controllo il frigorifero e la dispensa
+Creo una lista vuota chiamata listaSpesa
+
+PER OGNI prodotto necessario in casa
+    SE il prodotto manca OPPURE sta per finire ALLORA
+        Aggiungo il prodotto a listaSpesa
+    
+
+Prendo il portafogli
+Controllo i contanti disponibili
+Prendo il coupon
+Vado al supermercato
+Prendo un carrello o un cestino
+
+PER OGNI prodotto in listaSpesa
+    Cerco il prodotto tra gli scaffali
+    SE il prodotto è disponibile ALLORA
+        Metto il prodotto nel carrello
+        Segno il prodotto come preso
+    ALTRIMENTI
+        Valuto un prodotto alternativo
+        SE esiste un'alternativa valida ALLORA
+            Metto l'alternativa nel carrello
+            Segno il prodotto come sostituito
+        ALTRIMENTI
+            Lascio il prodotto come non acquistato
+ 
+
+Vado alla cassa
+SE il coupon è ancora valido ALLORA
+    Uso il coupon
+    Applico lo sconto
+ALTRIMENTI
+    Pago senza coupon
+
+
+Calcolo il totale finale
+SE il totale finale è minore o uguale ai contanti disponibili ALLORA
+    Pago la spesa
+    Torno a casa
+    Sistemo i prodotti
+ALTRIMENTI
+    Rimuovo prodotti non indispensabili dal carrello FINCHÉ il totale non rientra nel budget
+    Pago la spesa
+    Torno a casa
+    Sistemo i prodotti
+
+
+FINE
